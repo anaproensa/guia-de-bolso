@@ -17,7 +17,7 @@ export default function SituationCard({ situation, onOpen }) {
         </span>
       </div>
 
-      <h3 className="mt-3 font-serif text-lg leading-snug text-ink group-hover:italic">
+      <h3 className="mt-3 font-serif text-lg leading-snug text-ink">
         {situation.title}
       </h3>
 

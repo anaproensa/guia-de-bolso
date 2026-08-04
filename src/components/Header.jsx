@@ -11,7 +11,7 @@ export default function Header() {
               Guia de Bolso
             </h1>
             <p className="mt-1 font-mono text-[11px] uppercase tracking-label text-ink-soft">
-              Catálogo de situações do dia a dia — psicólogos &amp; pais
+              Catálogo de situações do dia a dia para pais ou responsáveis
             </p>
           </div>
         </div>

@@ -17,8 +17,6 @@ export default function App() {
   const [showForm, setShowForm] = useState(false)
 
   const isKids = activeTab === 'criancas'
-  const accentText = isKids ? 'text-kids' : 'text-adults'
-  const accentBorder = isKids ? 'border-kids' : 'border-adults'
 
   const filtered = useMemo(() => {
     const inTab = situations.filter((s) => s.area === activeTab)
@@ -56,7 +54,7 @@ export default function App() {
               <Tabs active={activeTab} onChange={handleTabChange} />
               <button
                 onClick={() => setShowForm(true)}
-                className={`flex items-center justify-center gap-2 rounded-sm border ${accentBorder} px-4 py-2 font-mono text-xs uppercase tracking-label ${accentText} hover:bg-card`}
+                className="flex items-center justify-center gap-2 rounded-sm border border-white/30 px-4 py-2 font-mono text-xs uppercase tracking-label text-white hover:border-card hover:bg-card hover:text-ink"
               >
                 <Plus className="h-4 w-4" strokeWidth={1.5} />
                 Nova situação
@@ -74,7 +72,7 @@ export default function App() {
             </div>
 
             {filtered.length === 0 ? (
-              <p className="mt-16 text-center font-mono text-xs uppercase tracking-label text-ink-soft">
+              <p className="mt-16 text-center font-mono text-xs uppercase tracking-label text-white/70">
                 Nenhuma situação encontrada
               </p>
             ) : (

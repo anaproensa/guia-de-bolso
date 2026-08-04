@@ -20,7 +20,7 @@ export default function Tabs({ active, onChange }) {
                 ? accent === 'kids'
                   ? 'border-kids bg-kids-soft text-kids'
                   : 'border-adults bg-adults-soft text-adults'
-                : 'border-hairline bg-transparent text-ink-soft hover:border-ink-soft'
+                : 'border-white/25 bg-transparent text-white/70 hover:border-white/50 hover:text-white'
             }`}
           >
             {tab.label}

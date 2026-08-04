@@ -4,18 +4,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        paper: '#EEEBDD',
-        card: '#FBFAF3',
-        ink: '#262F27',
-        'ink-soft': '#5C6659',
-        hairline: '#D9D3BE',
+        paper: '#D8D3B3',
+        card: '#FBF9F1',
+        ink: '#603314',
+        'ink-soft': '#8C7263',
+        hairline: '#C7BE9A',
         kids: {
-          DEFAULT: '#B27F27',
-          soft: '#F1E2BE',
+          DEFAULT: '#76845B',
+          soft: '#E6EADA',
         },
         adults: {
-          DEFAULT: '#79536A',
-          soft: '#EADAE3',
+          DEFAULT: '#57636E',
+          soft: '#E2E5E7',
         },
       },
       fontFamily: {

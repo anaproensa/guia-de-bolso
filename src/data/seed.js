@@ -149,6 +149,188 @@ export const SEED_CRIANCAS = [
         'Borrifador com água e um rótulo divertido feito junto com a criança, borrifado nos cantos do quarto antes de dormir como ritual de proteção simbólica.',
     },
   },
+  {
+    id: 'C-07',
+    area: 'criancas',
+    title: 'Não sabe perder em jogos',
+    faixa: '4 a 10 anos',
+    sinais: [
+      'Chora, grita ou desiste no meio do jogo quando está perdendo',
+      'Acusa os outros de trapacear ou muda as regras no meio da partida',
+      'Recusa jogar de novo depois de uma derrota',
+      'Fica com raiva de quem venceu, mesmo entre amigos ou irmãos',
+    ],
+    oQueFazer: [
+      'Nomeie o sentimento sem minimizar: "Ficar chateado quando perde é normal"',
+      'Jogue com a criança e modele como reagir a uma derrota (ex: "Ah, perdi! Vamos de novo")',
+      'Combine as regras antes de começar, incluindo o que fazer ao perder',
+      'Não deixe a criança sempre vencer só para evitar a frustração',
+      'Elogie o esforço e a tentativa, não só o resultado',
+    ],
+    atividade: {
+      titulo: 'Jogo da vez',
+      descricao:
+        'Escolher um jogo simples de tabuleiro ou cartas e jogar várias rodadas seguidas, criando repetição segura para praticar ganhar e perder na mesma tarde.',
+    },
+    quandoBuscarAjuda:
+      'Se a reação à derrota envolver agressão física, crises muito longas, ou recusa total em participar de brincadeiras coletivas.',
+  },
+  {
+    id: 'C-08',
+    area: 'criancas',
+    title: 'Dificuldade para fazer amigos',
+    faixa: '5 a 11 anos',
+    sinais: [
+      'Fica sozinha na maior parte dos intervalos',
+      'Não sabe como se aproximar de um grupo já formado',
+      'Prefere brincar sozinha mesmo tendo oportunidade de interagir',
+      'Reclama de não ser convidada para brincadeiras ou aniversários',
+    ],
+    oQueFazer: [
+      'Converse sobre o que aconteceu no dia sem julgar ou comparar com outras crianças',
+      'Pratique em casa frases simples para puxar conversa ou pedir para entrar numa brincadeira',
+      'Converse com a escola sobre como tem sido a interação nos intervalos',
+      'Incentive convites pequenos (um coleguinha por vez) em vez de grupos grandes',
+      'Valorize as qualidades da criança sem forçar um jeito de ser mais "sociável"',
+    ],
+    atividade: {
+      titulo: 'Ensaio de brincadeira',
+      descricao:
+        'Em casa, encenar com bonecos ou brinquedos situações de pedir para entrar numa brincadeira, treinando frases e reações antes de viver a situação real.',
+    },
+    quandoBuscarAjuda:
+      'Se o isolamento vier acompanhado de tristeza persistente, recusa em ir à escola, ou sinais de exclusão ativa pelos colegas.',
+  },
+  {
+    id: 'C-09',
+    area: 'criancas',
+    title: 'Medo de fenômenos externos (trovão, chuva...)',
+    faixa: '3 a 8 anos',
+    sinais: [
+      'Chora, se esconde ou fica agitada diante de trovão, chuva forte ou outros estímulos específicos',
+      'Pergunta repetidamente se "vai acontecer de novo"',
+      'Evita sair de casa ou ambientes onde o medo pode aparecer',
+      'O medo persiste mesmo depois de explicações tranquilizadoras',
+    ],
+    oQueFazer: [
+      'Não minimize nem ridicularize o medo, mesmo parecendo desproporcional',
+      'Explique o fenômeno de forma simples e concreta, adequada à idade',
+      'Fique por perto durante o momento de medo, sem forçar exposição brusca',
+      'Ofereça uma forma de se sentir segura no ambiente (abraço, cantar, som ambiente)',
+      'Reduza a exposição a notícias ou comentários alarmistas sobre o assunto',
+    ],
+    atividade: {
+      titulo: 'Caderno do que eu sei',
+      descricao:
+        'Desenhar ou colar figuras explicando de forma simples como o fenômeno funciona, transformando o desconhecido assustador em algo compreensível.',
+    },
+    quandoBuscarAjuda:
+      'Se o medo começar a se espalhar para outras situações, causar evitação significativa do dia a dia, ou não diminuir com o tempo e a informação.',
+  },
+  {
+    id: 'C-10',
+    area: 'criancas',
+    title: 'Separação / divórcio dos pais',
+    faixa: '3 a 12 anos',
+    sinais: [
+      'Pergunta repetidamente se a separação é "culpa dela"',
+      'Alterna entre tristeza, raiva e tentativas de reaproximar os pais',
+      'Muda de comportamento na escola ou em casa após a notícia',
+      'Demonstra insegurança sobre a rotina (onde vai morar, com quem vai ficar)',
+    ],
+    oQueFazer: [
+      'Explique a separação com linguagem simples e adequada à idade, juntos se possível',
+      'Deixe claro, com todas as palavras, que a separação não é culpa da criança',
+      'Mantenha rotinas previsíveis nas duas casas, quando aplicável',
+      'Evite falar mal do outro genitor na frente da criança',
+      'Garanta que o vínculo com os dois pais continue sendo possível e incentivado',
+    ],
+    atividade: {
+      titulo: 'Duas casas, um coração',
+      descricao:
+        'Criar um pequeno álbum ou desenho mostrando as pessoas que amam a criança em cada casa, reforçando que o afeto não diminuiu.',
+    },
+    quandoBuscarAjuda:
+      'Se a criança apresentar sinais de culpa persistente, queda no desempenho escolar, ou for exposta a conflitos intensos entre os pais.',
+  },
+  {
+    id: 'C-11',
+    area: 'criancas',
+    title: 'Bullying na escola',
+    faixa: '6 a 12 anos',
+    sinais: [
+      'Resistência ou choro na hora de ir à escola sem motivo aparente',
+      'Objetos pessoais quebrados, sumidos ou danificados com frequência',
+      'Queda repentina na autoestima ou no desempenho escolar',
+      'Evita falar sobre os colegas ou fica visivelmente tensa ao ser questionada sobre a escola',
+    ],
+    oQueFazer: [
+      'Acredite no relato da criança e não minimize ("é coisa de criança")',
+      'Pergunte com calma, sem pressionar, o que tem acontecido',
+      'Procure a escola formalmente para relatar e pedir um plano de ação',
+      'Reforce que pedir ajuda não é fraqueza nem "dedurar"',
+      'Fortaleça a autoestima da criança fora do contexto do bullying (esportes, hobbies, amizades)',
+    ],
+    atividade: {
+      titulo: 'Rede de apoio',
+      descricao:
+        'Desenhar junto com a criança um mapa das pessoas em quem ela confia (familiares, professores, amigos), deixando claro a quem recorrer em momentos difíceis.',
+    },
+    quandoBuscarAjuda:
+      'Se houver sinais de ansiedade intensa, isolamento social, recusa persistente em ir à escola, ou qualquer indício de risco à integridade física da criança.',
+  },
+  {
+    id: 'C-12',
+    area: 'criancas',
+    title: 'Relação distante com o pai',
+    faixa: '3 a 12 anos',
+    sinais: [
+      'Pouco contato ou tempo de qualidade com a figura paterna',
+      'Criança evita ou hesita em falar sobre o pai',
+      'Busca aprovação ou atenção de forma intensa quando o pai está presente',
+      'Comportamentos de tristeza ou irritação após visitas ou contatos com o pai',
+    ],
+    oQueFazer: [
+      'Não force a criança a falar sobre o assunto, mas mantenha o espaço aberto',
+      'Evite comentários negativos sobre o pai na frente da criança',
+      'Incentive pequenos momentos de conexão quando houver contato (uma ligação, uma atividade curta)',
+      'Valorize outras figuras de referência presentes na vida da criança',
+      'Observe sem dramatizar, dando espaço para a criança expressar o que sente',
+    ],
+    atividade: {
+      titulo: 'Carta para o pai',
+      descricao:
+        'Escrever ou desenhar uma carta (enviada ou não) contando o que a criança gostaria de fazer ou dizer para o pai, dando forma ao que sente.',
+    },
+    quandoBuscarAjuda:
+      'Se a ausência afetar significativamente a autoestima, o comportamento ou o desempenho escolar da criança de forma persistente.',
+  },
+  {
+    id: 'C-13',
+    area: 'criancas',
+    title: 'Mudanças importantes na rotina',
+    faixa: '3 a 10 anos',
+    sinais: [
+      'Resistência ou ansiedade diante de mudanças de casa, escola ou rotina',
+      'Perguntas repetidas sobre "como vai ser" depois da mudança',
+      'Regressão temporária de comportamentos já superados',
+      'Irritabilidade ou choro mais frequente no período de transição',
+    ],
+    oQueFazer: [
+      'Anuncie a mudança com antecedência e linguagem adequada à idade',
+      'Mantenha o que for possível igual (objetos, horários, pessoas) durante a transição',
+      'Envolva a criança em pequenas decisões relacionadas à mudança',
+      'Valide a tristeza ou o medo de mudar, sem apressar a adaptação',
+      'Reforce o que continua igual, mesmo em meio à mudança',
+    ],
+    atividade: {
+      titulo: 'Livro da mudança',
+      descricao:
+        'Montar um pequeno caderno com fotos ou desenhos do "antes" e do "depois", ajudando a criança a visualizar e se preparar para a transição.',
+    },
+    quandoBuscarAjuda:
+      'Se a adaptação se estender por muitas semanas sem sinais de melhora, ou vier acompanhada de sintomas físicos, regressão importante ou isolamento.',
+  },
 ]
 
 export const SEED_ADULTOS = [

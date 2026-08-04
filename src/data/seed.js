@@ -152,28 +152,28 @@ export const SEED_CRIANCAS = [
   {
     id: 'C-07',
     area: 'criancas',
-    title: 'Não sabe perder em jogos',
-    faixa: '4 a 10 anos',
+    title: 'Não sabe perder / baixa tolerância à frustração',
+    faixa: '3 a 10 anos',
     sinais: [
       'Chora, grita ou desiste no meio do jogo quando está perdendo',
-      'Acusa os outros de trapacear ou muda as regras no meio da partida',
-      'Recusa jogar de novo depois de uma derrota',
-      'Fica com raiva de quem venceu, mesmo entre amigos ou irmãos',
+      'Reage com crise ao ouvir um "não" ou ter um pedido negado',
+      'Desiste rápido de tarefas difíceis ou muda de atividade ao primeiro obstáculo',
+      'Fica com raiva de quem venceu ou de quem impôs um limite, mesmo em situações simples',
     ],
     oQueFazer: [
-      'Nomeie o sentimento sem minimizar: "Ficar chateado quando perde é normal"',
-      'Jogue com a criança e modele como reagir a uma derrota (ex: "Ah, perdi! Vamos de novo")',
-      'Combine as regras antes de começar, incluindo o que fazer ao perder',
-      'Não deixe a criança sempre vencer só para evitar a frustração',
-      'Elogie o esforço e a tentativa, não só o resultado',
+      'Nomeie o sentimento sem minimizar: "Ficar chateado quando perde ou ouve um não é normal"',
+      'Mantenha o limite ou o resultado do jogo, mesmo diante do choro ou da raiva',
+      'Modele como lidar com a frustração (ex: "Ah, perdi! Vamos de novo" ou "Eu também não gosto de ouvir não às vezes")',
+      'Ofereça desafios com dificuldade crescente para treinar a tolerância aos poucos',
+      'Elogie o esforço e a tentativa, não só o resultado ou a obediência imediata',
     ],
     atividade: {
       titulo: 'Jogo da vez',
       descricao:
-        'Escolher um jogo simples de tabuleiro ou cartas e jogar várias rodadas seguidas, criando repetição segura para praticar ganhar e perder na mesma tarde.',
+        'Escolher um jogo simples de tabuleiro ou cartas e jogar várias rodadas seguidas, criando repetição segura para praticar ganhar, perder e esperar a vez na mesma tarde.',
     },
     quandoBuscarAjuda:
-      'Se a reação à derrota envolver agressão física, crises muito longas, ou recusa total em participar de brincadeiras coletivas.',
+      'Se a reação à frustração envolver agressão física, crises muito longas e frequentes, ou dificuldade importante em aceitar qualquer limite no dia a dia.',
   },
   {
     id: 'C-08',

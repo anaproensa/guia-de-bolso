@@ -1,0 +1,11 @@
+export default function Footer() {
+  return (
+    <footer className="border-t border-white/15">
+      <div className="mx-auto max-w-5xl px-4 py-3 sm:px-6">
+        <p className="text-center font-mono text-[10px] uppercase tracking-label text-white/70">
+          Este guia é um apoio no dia a dia e não substitui acompanhamento profissional.
+        </p>
+      </div>
+    </footer>
+  )
+}

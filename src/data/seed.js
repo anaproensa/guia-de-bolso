@@ -464,4 +464,112 @@ export const SEED_ADULTOS = [
     quandoBuscarAjuda:
       'Se houver risco de comportamentos impulsivos, sinais de depressão prolongada, ou dificuldade de funcionar no dia a dia após várias semanas.',
   },
+  {
+    id: 'A-06',
+    area: 'adultos',
+    subcategoria: 'casal',
+    title: 'Dividir tarefas sem ressentimento',
+    faixa: 'Casais dividindo a rotina doméstica e dos filhos',
+    sinais: [
+      'Um dos dois parece sempre estar "no piloto automático" cuidando de tudo, mesmo sem ninguém ter combinado',
+      'Comentários irônicos ou de cansaço aparecem sobre quem faz mais',
+      'Sensação de que pedir ajuda é mais cansativo do que simplesmente fazer sozinho(a)',
+      'Discussões recorrentes sobre "eu já fiz X, por que você não fez Y"',
+    ],
+    oQueFazer: [
+      'Façam uma lista real de tudo que a casa e os filhos exigem por semana, sem deixar de fora tarefas invisíveis (agendar consultas, lembrar aniversários, organizar a rotina)',
+      'Conversem sobre essa lista fora do calor de uma discussão, com tempo e calma',
+      'Dividam por preferência e disponibilidade real, não só "meio a meio" no papel',
+      'Revisem a divisão a cada poucos meses, porque a rotina muda',
+      'Reconheçam em voz alta o que o outro faz, mesmo o que parece pequeno',
+    ],
+    atividade: {
+      titulo: 'Mapa de quem faz o quê',
+      descricao:
+        'Em uma folha ou app de notas, listem juntos todas as tarefas da casa e dos filhos, e ao lado de cada uma escrevam quem costuma fazer hoje. Só de ver o mapa completo já costuma gerar boas conversas.',
+    },
+    quandoBuscarAjuda:
+      'Se o ressentimento estiver presente na maior parte das conversas do casal, ou se as tentativas de reequilibrar a divisão sempre esbarrarem no mesmo conflito sem solução.',
+  },
+  {
+    id: 'A-07',
+    area: 'adultos',
+    subcategoria: 'casal',
+    title: 'Apoiar o parceiro exausto com os filhos',
+    faixa: 'Quando um dos dois está sobrecarregado na criação dos filhos',
+    sinais: [
+      'Impaciência maior que o normal com as crianças ou com o parceiro',
+      'Frases como "eu não aguento mais" ou "não sei quanto tempo vou dar conta"',
+      'Isolamento, silêncio ou irritabilidade constante fora do normal da pessoa',
+      'Queda visível de energia, sono ou disposição para qualquer coisa além do básico',
+    ],
+    oQueFazer: [
+      'Não espere um pedido de ajuda explícito — observe os sinais e ofereça revezar antes que a pessoa peça',
+      'Assuma tarefas concretas, não só "o que você precisar": "eu cuido do banho hoje" funciona melhor que "me avisa se precisar de algo"',
+      'Garanta um tempo sozinho(a) real para o parceiro exausto, mesmo que curto, sem crianças e sem lista de tarefas',
+      'Evite comparar cansaços ("eu também trabalho o dia todo") no momento em que o outro está no limite',
+      'Depois que a fase mais pesada passar, conversem sobre o que ajudaria a evitar chegar nesse ponto de novo',
+    ],
+    atividade: {
+      titulo: 'Revezamento de 24 horas',
+      descricao:
+        'Combinem 24 horas em que o parceiro mais sobrecarregado fica livre das tarefas dos filhos, e o outro assume tudo sozinho. Sem culpa, sem cobrança — só descanso de verdade.',
+    },
+    quandoBuscarAjuda:
+      'Se o esgotamento persistir por semanas mesmo com apoio, ou vier acompanhado de sinais de depressão, ansiedade intensa ou pensamentos de desistência.',
+  },
+  {
+    id: 'A-08',
+    area: 'adultos',
+    subcategoria: 'casal',
+    title: 'Discordar sobre educação na frente dos filhos',
+    faixa: 'Casais com estilos diferentes de educar',
+    sinais: [
+      'Um corrige ou contradiz o outro na frente da criança, no calor do momento',
+      'A criança percebe a brecha e começa a usar um dos pais contra o outro',
+      'Discussões sobre limites acontecem em voz alta, durante o próprio conflito com a criança',
+      'Sensação de estar "competindo" para ver quem tem razão, em vez de resolver juntos',
+    ],
+    oQueFazer: [
+      'Combinem, fora da hora do conflito, que discordâncias sobre educação se resolvem em particular, não na frente da criança',
+      'Se um dos dois já colocou um limite, o outro sustenta na hora, mesmo discordando — e conversam depois',
+      'Criem um sinal discreto entre vocês (uma palavra, um gesto) para indicar "vamos conversar sobre isso depois"',
+      'Alinhem previamente os pontos mais frequentes de discordância (hora de dormir, telas, doces) antes que a situação aconteça de novo',
+      'Lembrem que a criança não precisa de pais idênticos, precisa de pais que não a colocam no meio de um conflito',
+    ],
+    atividade: {
+      titulo: 'Código de recuo',
+      descricao:
+        'Escolham juntos uma palavra ou gesto discreto que qualquer um dos dois pode usar na frente da criança quando sentir que precisa recuar de uma discussão de educação, deixando a conversa de verdade para depois, em particular.',
+    },
+    quandoBuscarAjuda:
+      'Se as discordâncias forem constantes, muito acaloradas na frente dos filhos, ou se a criança começar a manipular abertamente a diferença entre os pais.',
+  },
+  {
+    id: 'A-09',
+    area: 'adultos',
+    subcategoria: 'casal',
+    title: 'Reconectar quando virou "equipe de logística"',
+    faixa: 'Casais com filhos, sobrecarregados pela rotina',
+    sinais: [
+      'As conversas do casal giram quase só em torno de agenda, tarefas e filhos',
+      'Pouco ou nenhum contato físico afetivo fora do automático',
+      'Sensação de estar morando com um "sócio" em vez de um parceiro',
+      'Dificuldade de lembrar a última vez que saíram ou conversaram sem falar de logística',
+    ],
+    oQueFazer: [
+      'Nomeiem o padrão sem culpa: "a gente virou só equipe de operação da casa" é uma constatação, não uma acusação',
+      'Reservem um momento fixo na semana só dos dois, mesmo que curto e em casa',
+      'Combinem, nesse momento, não falar sobre filhos, tarefas ou agenda',
+      'Retomem pequenos gestos de afeto do dia a dia (um beijo mais longo, uma mensagem no meio do dia) sem esperar uma ocasião especial',
+      'Aceitem que reconectar é um processo de pequenos hábitos repetidos, não uma conversa única que resolve tudo',
+    ],
+    atividade: {
+      titulo: 'Encontro semanal dos dois',
+      descricao:
+        'Separem 20 a 30 minutos fixos por semana, só o casal, com uma regra simples: nada de falar sobre filhos, casa ou trabalho. Pode ser um chá na varanda, uma caminhada curta — o que for possível na rotina de vocês.',
+    },
+    quandoBuscarAjuda:
+      'Se a distância persistir por muitos meses, vier acompanhada de ressentimento constante, ou se um dos dois sentir que a relação perdeu o sentido de parceria.',
+  },
 ]

@@ -1,6 +1,7 @@
 import { ArrowLeft, Eye, ListChecks, Sparkles, TriangleAlert } from 'lucide-react'
+import RegistrarOcorrencia from './RegistrarOcorrencia'
 
-export default function SituationDetail({ situation, onBack }) {
+export default function SituationDetail({ situation, onBack, onOpenFilhos }) {
   const isKids = situation.area === 'criancas'
   const accentText = isKids ? 'text-kids' : 'text-adults'
   const accentBorder = isKids ? 'border-kids' : 'border-adults'
@@ -82,6 +83,12 @@ export default function SituationDetail({ situation, onBack }) {
             {situation.atividade.descricao}
           </p>
         </section>
+
+        {isKids && (
+          <section className="mt-8 border-t border-hairline pt-6">
+            <RegistrarOcorrencia situation={situation} onOpenFilhos={onOpenFilhos} />
+          </section>
+        )}
 
         {situation.quandoBuscarAjuda && (
           <section className="mt-8 border-t border-hairline pt-6">

@@ -10,10 +10,11 @@ import { useSituations } from '../hooks/useSituations'
 import { useDesafiosFeitos } from '../hooks/useDesafiosFeitos'
 import { getDesafioDaSemana } from '../data/desafios'
 
-export default function GuiaSection() {
+export default function GuiaSection({ onOpenFilhos }) {
   const { situations, addSituation } = useSituations()
   const { isFeito, toggleFeito } = useDesafiosFeitos()
   const [activeTab, setActiveTab] = useState('criancas')
+  const [adultosSub, setAdultosSub] = useState('geral')
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState(null)
   const [showForm, setShowForm] = useState(false)
@@ -22,17 +23,25 @@ export default function GuiaSection() {
   const desafio = useMemo(() => getDesafioDaSemana(), [])
 
   const filtered = useMemo(() => {
-    const inTab = situations.filter((s) => s.area === activeTab)
+    const inTab = situations.filter((s) => {
+      if (s.area !== activeTab) return false
+      if (activeTab === 'adultos') {
+        const isCasal = s.subcategoria === 'casal'
+        return adultosSub === 'casal' ? isCasal : !isCasal
+      }
+      return true
+    })
     if (!query.trim()) return inTab
     const q = query.trim().toLowerCase()
     return inTab.filter((s) => {
       const haystack = [s.title, s.faixa, s.id, ...(s.sinais || [])].join(' ').toLowerCase()
       return haystack.includes(q)
     })
-  }, [situations, activeTab, query])
+  }, [situations, activeTab, adultosSub, query])
 
   const handleTabChange = (tab) => {
     setActiveTab(tab)
+    setAdultosSub('geral')
     setSelected(null)
     setQuery('')
   }
@@ -45,7 +54,13 @@ export default function GuiaSection() {
   }
 
   if (selected) {
-    return <SituationDetail situation={selected} onBack={() => setSelected(null)} />
+    return (
+      <SituationDetail
+        situation={selected}
+        onBack={() => setSelected(null)}
+        onOpenFilhos={onOpenFilhos}
+      />
+    )
   }
 
   return (
@@ -64,6 +79,31 @@ export default function GuiaSection() {
           Nova situação
         </button>
       </div>
+
+      {activeTab === 'adultos' && (
+        <div className="mt-3 flex gap-2">
+          <button
+            onClick={() => setAdultosSub('geral')}
+            className={`rounded-sm border px-3 py-1.5 font-mono text-[11px] uppercase tracking-label transition-colors ${
+              adultosSub === 'geral'
+                ? 'border-adults bg-adults-soft text-adults'
+                : 'border-white/25 text-white/70 hover:border-white/50 hover:text-white'
+            }`}
+          >
+            Geral
+          </button>
+          <button
+            onClick={() => setAdultosSub('casal')}
+            className={`rounded-sm border px-3 py-1.5 font-mono text-[11px] uppercase tracking-label transition-colors ${
+              adultosSub === 'casal'
+                ? 'border-adults bg-adults-soft text-adults'
+                : 'border-white/25 text-white/70 hover:border-white/50 hover:text-white'
+            }`}
+          >
+            Casal
+          </button>
+        </div>
+      )}
 
       <div className="mt-6">
         <SearchBar

@@ -65,3 +65,11 @@ export const FASES = [
     ],
   },
 ]
+
+export function getFaseParaIdade(idade) {
+  if (idade <= 2) return FASES[0]
+  if (idade <= 4) return FASES[1]
+  if (idade <= 6) return FASES[2]
+  if (idade <= 9) return FASES[3]
+  return FASES[4]
+}

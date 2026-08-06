@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { ArrowLeft, Eye, ListChecks } from 'lucide-react'
 import { FASES } from '../data/fases'
 
@@ -84,8 +84,16 @@ function DetalheFase({ fase, onBack }) {
   )
 }
 
-export default function FasesSection() {
-  const [fase, setFase] = useState(null)
+export default function FasesSection({ faseAlvo, onConsumeFaseAlvo }) {
+  const [fase, setFase] = useState(faseAlvo || null)
+
+  useEffect(() => {
+    if (faseAlvo) {
+      setFase(faseAlvo)
+      onConsumeFaseAlvo?.()
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [faseAlvo])
 
   if (fase) {
     return <DetalheFase fase={fase} onBack={() => setFase(null)} />

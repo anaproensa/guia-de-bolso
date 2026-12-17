@@ -1,21 +1,19 @@
-COMO COLOCAR SUAS FOTOS NO SITE
-================================
+COMO TROCAR A FOTO DO SITE
+==========================
 
-Coloque nesta pasta (img) as fotos com EXATAMENTE estes nomes:
+A foto do topo do site é o arquivo:  foto-principal.jpg
 
-1. foto-principal.jpg  -> aparece no topo do site.
-   Formato vertical (em pé), por exemplo 800 x 1000 pixels.
+Para trocar, envie para esta pasta (img) uma foto com EXATAMENTE esse nome.
 
-2. foto-sobre.jpg      -> aparece na seção "Sobre mim".
-   Formato quadrado, por exemplo 800 x 800 pixels.
+Como deve ser a foto:
+- Vertical (em pé), de preferência com espaço acima da cabeça e dos lados.
+- Fundo simples (parede, estante, consultório).
+- Boa resolução: pelo menos 1200 pixels de largura.
+- Menos de 400 KB. Para diminuir de graça: https://squoosh.app (MozJPEG, qualidade 75).
+- Use a extensão .jpg (não .jpeg, .png ou .HEIC).
 
-Dicas:
-- Use letras minúsculas e a extensão .jpg (não .jpeg, não .png, não .HEIC).
-- Para o site ficar rápido, cada foto deve ter menos de 300 KB.
-  Você pode reduzir de graça em https://squoosh.app (qualidade 75).
-- Enquanto a foto não existir, o site mostra um quadro rosa pontilhado
-  no lugar dela. Assim que você enviar o arquivo, a foto aparece sozinha.
-- Não use fotos de pacientes nem imagens que identifiquem pessoas atendidas.
+No celular, o texto fica sobre a parte de baixo da foto.
+No computador, o texto fica à esquerda e a foto aparece mais à direita.
 
 A imagem compartilhar.png é a que aparece quando alguém manda o link
-do site no WhatsApp. Ela já está pronta, mas pode ser trocada.
+do site no WhatsApp.

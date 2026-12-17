@@ -9,18 +9,17 @@ O site está na pasta **`site/`**. Lá dentro:
 | `sitemap.xml` | "Mapa" do site para o Google |
 | `favicon.svg` | Iconezinho que aparece na aba do navegador |
 | `img/compartilhar.png` | Imagem que aparece quando alguém manda o link no WhatsApp |
-| `img/LEIA-ME.txt` | Como colocar suas fotos |
+| `img/foto-principal.jpg` | A foto do início do site (por enquanto, provisória) |
+| `img/LEIA-ME.txt` | Como trocar a foto |
 
 ---
 
-## Etapa 0: colocar suas fotos
+## Etapa 0: colocar a sua foto
 
-1. Escolha 2 fotos suas: uma **vertical** e uma **quadrada**.
-2. Diminua o tamanho delas em https://squoosh.app (escolha "MozJPEG", qualidade 75).
-3. Renomeie para **`foto-principal.jpg`** (vertical) e **`foto-sobre.jpg`** (quadrada).
-4. Envie para a pasta `site/img/`. No GitHub: entre na pasta `site/img` → **Add file → Upload files** → arraste as fotos → **Commit changes**.
-
-Enquanto não houver foto, o site mostra um quadro rosa pontilhado no lugar.
+1. Escolha uma foto **vertical** (em pé), com espaço acima da cabeça, fundo simples e boa resolução (pelo menos 1200 pixels de largura).
+2. Diminua o tamanho dela em https://squoosh.app (escolha "MozJPEG", qualidade 75).
+3. Renomeie para **`foto-principal.jpg`**.
+4. Envie para a pasta `site/img/`, substituindo a foto provisória. No GitHub: entre na pasta `site/img` → **Add file → Upload files** → arraste a foto → **Commit changes**.
 
 ---
 
